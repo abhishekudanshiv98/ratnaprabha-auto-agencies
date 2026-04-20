@@ -22,6 +22,36 @@ a { text-decoration: none; color: inherit; }
 img { max-width: 100%; display: block; }
 ul { list-style: none; }
 
+/* ===== CAMPAIGN BANNER ===== */
+.campaign-banner {
+  position: relative;
+  width: 100%;
+  background: #1a0005;
+  line-height: 0;
+}
+.campaign-banner > a {
+  display: block;
+  width: 100%;
+}
+.campaign-banner img {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+.campaign-overlay-bar {
+  background: rgba(20, 0, 5, 0.88);
+  padding: 12px 0;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.9);
+  font-size: 0.88rem;
+}
+@media (max-width: 600px) {
+  .campaign-banner img { max-height: 220px; object-position: center center; }
+}
+
 /* ===== TOP BAR ===== */
 .top-bar {
   background: var(--red);
